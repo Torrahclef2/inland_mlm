@@ -123,18 +123,26 @@ class InstallerController extends Controller
     /**
      * Run database seeders
      */
-    public function runSeeding()
+    public function runSeeding(Request $request)
     {
         if ($this->isInstalled()) {
             return response()->json(['error' => 'Application already installed'], 403);
         }
 
         try {
+            // Run basic seeding first
             Artisan::call('db:seed', ['--class' => 'DatabaseSeeder', '--force' => true]);
+
+            // Run demo data seeding if requested
+            $includeDemo = $request->boolean('include_demo', false);
+            if ($includeDemo) {
+                Artisan::call('db:seed', ['--class' => 'DemoDataSeeder', '--force' => true]);
+            }
 
             return response()->json([
                 'success' => true,
-                'message' => 'Database seeding completed successfully'
+                'message' => 'Database seeding completed successfully',
+                'demo_loaded' => $includeDemo,
             ]);
         } catch (\Exception $e) {
             return response()->json([

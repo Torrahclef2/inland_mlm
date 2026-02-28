@@ -67,6 +67,13 @@ Configure your application:
 
 #### Step 4: Initial Data
 - Click "Load Initial Data"
+- **Choose to include demo data** (optional):
+  - ✅ **With Demo Data**: Loads sample users, transactions, and commissions
+    - Includes 8+ demo users with a network structure
+    - Sample transactions and commission history
+    - Perfect for exploring and testing features
+  - ❌ **Without Demo Data**: Only loads basic packages and settings
+    - Clean start for production setup
 - Loads packages: Bronze, Silver, Gold, Platinum
 - Creates root user and system settings
 - Initializes homepage sections
@@ -204,6 +211,80 @@ To reinstall the application:
 3. Go through the wizard again
 
 **Warning**: This will overwrite your database!
+
+## Demo Data Information
+
+### What's Included in Demo Data?
+
+When you choose to include demo data during installation, you get:
+
+**Sample Users (8+)**
+- Root Administrator
+- Platinum level members
+- Gold, Silver, and Bronze level members
+- Realistic names and email addresses
+- Pre-verified KYC status
+
+**Network Structure**
+- Binary tree hierarchy
+- 3-level deep user network
+- Distribution across packages
+- Real-like user statistics
+
+**Sample Transactions (40+)**
+- Package purchases
+- Commission income records
+- Wallet deposits/withdrawals
+- Various payment methods
+- Different transaction statuses
+
+**Commission History**
+- Direct referral commissions
+- Indirect (level) commissions
+- Realistic commission amounts
+- 60-day historical data
+
+### Demo User Credentials
+
+All demo users have the password: `password`
+
+**Key Demo Accounts:**
+- Root Admin: root@mlm.com
+- John Smith (Platinum): john.smith@example.com
+- Sarah Johnson (Gold): sarah.johnson@example.com
+- Michael Brown (Gold): michael.brown@example.com
+
+### Managing Demo Data
+
+**View Demo Users**
+1. Log in to admin dashboard
+2. Go to Users → All Users
+3. Demo accounts have sample data filled in
+
+**Delete Demo Data**
+- Delete users individually from admin panel
+- All associated transactions/commissions are handled automatically
+- Or reinstall without demo data for a clean slate
+
+**Modify Demo Data**
+- Edit user details, wallets, etc. from admin panel
+- Add/remove commissions as needed
+- Create new users or packages
+
+### Why Use Demo Data?
+
+✅ **Development**: Test features with realistic data structure  
+✅ **Training**: Show clients how the system works  
+✅ **Testing**: Verify commission calculations with sample data  
+✅ **Demo**: Present working examples to stakeholders  
+✅ **Learning**: Understand user interactions and workflows  
+
+### When to Skip Demo Data?
+
+❌ **Production Setup**: Clean database for live business  
+❌ **Existing Users**: If migrating from other systems  
+❌ **Custom Config**: When you need total control over data  
+❌ **Privacy**: For sensitive or confidential deployments  
 
 ## Support
 

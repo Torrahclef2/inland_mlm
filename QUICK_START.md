@@ -43,6 +43,17 @@ The Inland MLM platform now includes a fully automated installer. Just follow th
    - Packages, settings, and default data will be loaded
    - Takes just a moment
 
+#### 5. **Load Initial Data**
+   - Customize data loading:
+     - ✅ **Include Demo Data** (checked by default)
+       - Sample users with realistic network structure
+       - Demo transactions and commission history
+       - Great for testing and exploration
+     - ❌ **Skip Demo Data**
+       - Clean start with just packages and settings
+       - Better for production setup
+   - Click "Load Initial Data"
+
 #### 6. **Create Admin Account**
    Create your administrator account:
    - **Name**: Your name
@@ -84,6 +95,39 @@ After installation, use:
 - **Email**: Your provided email
 - **Password**: Your provided password
 - **URL**: http://localhost/inland_MLM/admin/login
+
+## 📊 Demo Data
+
+If you chose to include demo data during installation, you have:
+
+**8+ Sample Users with:**
+- Distributed across Bronze, Silver, Gold, Platinum packages
+- 3-level binary tree network structure
+- Pre-verified KYC status
+- Realistic user statistics
+
+**Sample Transactions & Commissions:**
+- 40+ transaction records
+- Commission history across 3 levels
+- Multiple payment methods
+- 60-day historical data
+
+**Demo Login Accounts:**
+```
+Username: john.smith@example.com
+Password: password
+Package: Platinum
+
+Username: sarah.johnson@example.com
+Password: password
+Package: Gold
+```
+
+### Managing Demo Data
+- View all demo users in Admin → Users
+- Edit or delete individual records
+- Or reinstall without demo data for a clean slate
+- See INSTALLER_GUIDE.md for full details
 
 ## ⚙️ Configuration
 
